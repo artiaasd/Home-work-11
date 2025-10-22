@@ -12,7 +12,7 @@ test('get order with correct id should receive code 200', async ({ request }) =>
   expect(response.status()).toBe(200)
 })
 
-test('get order with positive number(number 5) should receive code 200', async ({ request }) => {
+test('get order with positive number(number5) should receive code 200', async ({ request }) => {
   // Build and send a GET request to the server
   const response = await request.get('https://backend.tallinn-learning.ee/test-orders/5')
   // Log the response status, body and headers
